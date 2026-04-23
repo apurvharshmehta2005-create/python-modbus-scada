@@ -1,14 +1,15 @@
- # Extrusion Plant SCADA Dashboard 🏭
+
+ ## Extrusion Plant SCADA Dashboard 🏭
 
 This is a Python-based SCADA interface I built to monitor and control 42 heating zones for a 5-layer extrusion plant. It connects to the factory meters using Modbus TCP and provides a clean, real-time visual dashboard.
 
 ## Screenshots
 
 **Live Factory Dashboard:**
-![Dashboard](assets/dashboard.png)
+![Dashboard]<img width="1918" height="948" alt="dashboard png" src="https://github.com/user-attachments/assets/3fcbf3a8-3872-4884-a79a-8287b7912be3" />
 
 **Temperature Control Popup:**
-![Popup](assets/popup.png)
+![Popup]<img width="1737" height="523" alt="popup png" src="https://github.com/user-attachments/assets/295d7886-4023-42f0-ba04-6f60a414cb15" />
 
 ## Key Features
 * **Zero-Lag UI:** Updates the screen in chunks so the dashboard never freezes or lags while scrolling.
