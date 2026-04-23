@@ -19,6 +19,6 @@ This is a Python-based SCADA interface I built to monitor and control 42 heating
 ## How to Run It
 1. Install the required Python libraries:
    `pip install customtkinter pymodbus`
-2. Open `Master_SCADA.py` and update the IP address to match your Ethernet converter.
+2. Open `Master_Dashboard.py` and update the IP address to match your Ethernet converter.
 3. Run the code:
-   `python Master_SCADA.py`
+   `python Master_Dashboard.py`
